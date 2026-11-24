@@ -50,7 +50,7 @@ pip install -r requirements.txt
 
 This project is evaluated on the **MapDRv2** dataset, which features enhanced, continuous lane geometry annotations suitable for evaluating persistent mapping.
 
-1.  **Download the Dataset:** Please follow the instructions from the official MapDR project to obtain access to the dataset.
+1.  **Download the Dataset:** https://www.modelscope.cn/datasets/syliang/MapDRv2
 2.  **Data Structure:** Organize the dataset as follows. The `--data_path` argument should point to the root directory (`/path/to/mapdr_v2`).
 
     ```
